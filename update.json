@@ -1,7 +1,7 @@
 {
-  "version": "1.2.102",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.102/POSBridge-Setup-v1.2.102.exe",
-  "releaseNotes": "Datecs: butonul X detaliat tipărește raportul zilei fără închidere fiscală. Bara de jos afișează clar când există o actualizare și ce versiune este disponibilă. Mesajul de verificare a conexiunii BRD AIM psECR a fost clarificat.",
-  "publishedAt": "2026-11-25T08:00:37Z",
-  "assetName": "POSBridge-Setup-v1.2.102.exe"
+  "version": "1.2.103",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.103/POSBridge-Setup-v1.2.103.exe",
+  "releaseNotes": "Daisy: plata de tip 7 primită din Conexa este transmisă ca Plată modernă (slot 8), în loc de Numerar. Bază: sursele 1.2.101. Modificările specifice versiunii 1.2.102 pentru raportul Datecs X detaliat, bara de actualizări și mesajul BRD nu sunt incluse și vor fi reintegrate ulterior. Corecția Daisy este verificată automat; confirmarea pe imprimanta fizică rămâne necesară.",
+  "publishedAt": "2026-11-29T00:00:00Z",
+  "assetName": "POSBridge-Setup-v1.2.103.exe"
 }
