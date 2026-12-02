@@ -1,7 +1,7 @@
 {
-  "version": "1.2.103",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.103/POSBridge-Setup-v1.2.103.exe",
-  "releaseNotes": "Daisy: plata de tip 7 primită din Conexa este transmisă ca Plată modernă (slot 8), în loc de Numerar. Bază: sursele 1.2.101. Modificările specifice versiunii 1.2.102 pentru raportul Datecs X detaliat, bara de actualizări și mesajul BRD nu sunt incluse și vor fi reintegrate ulterior. Corecția Daisy este verificată automat; confirmarea pe imprimanta fizică rămâne necesară.",
-  "publishedAt": "2026-11-29T00:00:00Z",
-  "assetName": "POSBridge-Setup-v1.2.103.exe"
+  "version": "1.2.106",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.106/POSBridge-Setup-v1.2.106.exe",
+  "releaseNotes": "Suport CUSTOM prin USB-COM și Ethernet: rapoarte X/Z și PLU, memorie fiscală după dată sau număr Z, retipărire din jurnal și export TXT. Include configurarea plății card pe bon, manualul în română, driverele Datecs DUDE și testul bancar de 1,00 RON. La repararea conexiunii imprimantei se afișează etapele, timpul scurs și rezultatul reconectării. Dacă reconectarea eșuează, puteți solicita repornirea dispozitivului USB al imprimantei în Windows, inclusiv după trecerea din FiscalNet.",
+  "publishedAt": "2026-12-02T09:10:20Z",
+  "assetName": "POSBridge-Setup-v1.2.106.exe"
 }
