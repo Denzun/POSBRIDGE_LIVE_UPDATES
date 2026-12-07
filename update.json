@@ -1,7 +1,7 @@
 {
-  "version": "1.2.107",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.107/POSBridge-Setup-v1.2.107.exe",
-  "releaseNotes": "În Operațiuni, noul buton „Tremol · Finalizează bonul blocat” permite închiderea unui bon rămas deschis după plata integrală. POS Bridge verifică plata în casa fiscală, cere confirmarea operatorului și verifică rezultatul închiderii, fără a trimite o nouă plată.",
-  "publishedAt": "2026-12-07T11:04:22Z",
-  "assetName": "POSBridge-Setup-v1.2.107.exe"
+  "version": "1.2.108",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.108/POSBridge-Setup-v1.2.108.exe",
+  "releaseNotes": "Datecs: alegeți modelul exact la instalare sau din Configurare dispozitive → Drivere Datecs (DUDE). POS Bridge selectează versiunea potrivită și verifică driverul înregistrat în Windows. Kiturile standard și MX sunt incluse. Pentru FP-950MX, DUDE 1.1.0.3 se descarcă de la Datecs prin internet. Actualizările obișnuite păstrează driverul existent.",
+  "publishedAt": "2026-12-07T11:19:36Z",
+  "assetName": "POSBridge-Setup-v1.2.108.exe"
 }
