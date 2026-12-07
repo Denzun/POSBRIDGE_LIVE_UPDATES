@@ -1,7 +1,7 @@
 {
-  "version": "1.2.106",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.106/POSBridge-Setup-v1.2.106.exe",
-  "releaseNotes": "Suport CUSTOM prin USB-COM și Ethernet: rapoarte X/Z și PLU, memorie fiscală după dată sau număr Z, retipărire din jurnal și export TXT. Include configurarea plății card pe bon, manualul în română, driverele Datecs DUDE și testul bancar de 1,00 RON. La repararea conexiunii imprimantei se afișează etapele, timpul scurs și rezultatul reconectării. Dacă reconectarea eșuează, puteți solicita repornirea dispozitivului USB al imprimantei în Windows, inclusiv după trecerea din FiscalNet.",
-  "publishedAt": "2026-12-02T09:10:20Z",
-  "assetName": "POSBridge-Setup-v1.2.106.exe"
+  "version": "1.2.107",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.107/POSBridge-Setup-v1.2.107.exe",
+  "releaseNotes": "În Operațiuni, noul buton „Tremol · Finalizează bonul blocat” permite închiderea unui bon rămas deschis după plata integrală. POS Bridge verifică plata în casa fiscală, cere confirmarea operatorului și verifică rezultatul închiderii, fără a trimite o nouă plată.",
+  "publishedAt": "2026-12-07T11:04:22Z",
+  "assetName": "POSBridge-Setup-v1.2.107.exe"
 }
