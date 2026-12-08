@@ -1,7 +1,7 @@
 {
-  "version": "1.2.108",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.108/POSBridge-Setup-v1.2.108.exe",
-  "releaseNotes": "Datecs: alegeți modelul exact la instalare sau din Configurare dispozitive → Drivere Datecs (DUDE). POS Bridge selectează versiunea potrivită și verifică driverul înregistrat în Windows. Kiturile standard și MX sunt incluse. Pentru FP-950MX, DUDE 1.1.0.3 se descarcă de la Datecs prin internet. Actualizările obișnuite păstrează driverul existent.",
-  "publishedAt": "2026-12-07T11:19:36Z",
-  "assetName": "POSBridge-Setup-v1.2.108.exe"
+  "version": "1.2.110",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.110/POSBridge-Setup-v1.2.110.exe",
+  "releaseNotes": "Îmbunătățiri SmartPay: reconectare automată, verificarea conexiunii cu terminalul bancar, diagnosticarea porturilor COM ocupate și jurnale zilnice detaliate. Protecție împotriva debitării duble și verificarea plăților neconfirmate. Include noul ghid pentru driverele USB Daisy și toate îmbunătățirile anterioare.",
+  "publishedAt": "2026-12-08T08:22:34Z",
+  "assetName": "POSBridge-Setup-v1.2.110.exe"
 }
