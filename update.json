@@ -1,7 +1,7 @@
 {
-  "version": "1.2.111",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.111/POSBridge-Setup-v1.2.111.exe",
-  "releaseNotes": "Raiffeisen / Printec: detectarea automată a portului COM, memorarea terminalului și reconectarea automată după schimbarea portului USB. Selectarea manuală rămâne disponibilă. Include toate îmbunătățirile anterioare.",
-  "publishedAt": "2026-12-09T07:52:03Z",
-  "assetName": "POSBridge-Setup-v1.2.111.exe"
+  "version": "1.2.112",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.112/POSBridge-Setup-v1.2.112.exe",
+  "releaseNotes": "SmartPay poate tipări bonul în timp ce terminalul se reconectează, dacă plata din pos.txt a fost aprobată și corespunde bonului. Aprobarea se folosește o singură dată, fără o nouă debitare. Jurnalul oferă detalii suplimentare despre întreruperile conexiunii COM.",
+  "publishedAt": "2026-12-09T09:04:58Z",
+  "assetName": "POSBridge-Setup-v1.2.112.exe"
 }
