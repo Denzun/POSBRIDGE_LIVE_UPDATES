@@ -1,7 +1,7 @@
 {
-  "version": "1.2.112",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.112/POSBridge-Setup-v1.2.112.exe",
-  "releaseNotes": "SmartPay poate tipări bonul în timp ce terminalul se reconectează, dacă plata din pos.txt a fost aprobată și corespunde bonului. Aprobarea se folosește o singură dată, fără o nouă debitare. Jurnalul oferă detalii suplimentare despre întreruperile conexiunii COM.",
-  "publishedAt": "2026-12-09T09:04:58Z",
-  "assetName": "POSBridge-Setup-v1.2.112.exe"
+  "version": "1.2.114",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.114/POSBridge-Setup-v1.2.114.exe",
+  "releaseNotes": "SmartPay se reconectează mai rapid după revenirea portului USB și așteaptă finalizarea plății în curs. În modul POBsoft Retail, POS Bridge poate verifica în jurnalul terminalului o plată rămasă fără răspuns, fără a solicita o nouă debitare. Dacă rezultatul rămâne incert, plata este semnalată pentru verificare. Profilul Standard rămâne disponibil pentru Conexa și celelalte aplicații.",
+  "publishedAt": "2026-12-10T09:31:07Z",
+  "assetName": "POSBridge-Setup-v1.2.114.exe"
 }
