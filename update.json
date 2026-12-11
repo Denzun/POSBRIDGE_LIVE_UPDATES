@@ -1,7 +1,7 @@
 {
-  "version": "1.2.115",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.115/POSBridge-Setup-v1.2.115.exe",
-  "releaseNotes": "Pornire în fundal la 20 de secunde după autentificarea în Windows. La eșec, Planificatorul de activități poate reîncerca de două ori, la interval de un minut. În Setări puteți verifica starea pornirii automate și deschide jurnalul dedicat. O singură instanță POS Bridge poate procesa bonuri pe calculator. Include îmbunătățirile SmartPay din 1.2.114.",
-  "publishedAt": "2026-12-10T11:06:56Z",
-  "assetName": "POSBridge-Setup-v1.2.115.exe"
+  "version": "1.2.116",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.116/POSBridge-Setup-v1.2.116.exe",
+  "releaseNotes": "Tremol: în Operațiuni, „Închidere bon blocat” închide bonul achitat integral. Pentru un bon neachitat, POS Bridge afișează suma și cere confirmarea încasării în numerar. După o plată parțială, introduceți soldul afișat pe casa Tremol și confirmați suma primită în numerar.",
+  "publishedAt": "2026-12-11T09:30:21Z",
+  "assetName": "POSBridge-Setup-v1.2.116.exe"
 }
