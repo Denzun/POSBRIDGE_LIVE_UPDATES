@@ -1,7 +1,7 @@
 {
-  "version": "1.2.116",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.116/POSBridge-Setup-v1.2.116.exe",
-  "releaseNotes": "Tremol: în Operațiuni, „Închidere bon blocat” închide bonul achitat integral. Pentru un bon neachitat, POS Bridge afișează suma și cere confirmarea încasării în numerar. După o plată parțială, introduceți soldul afișat pe casa Tremol și confirmați suma primită în numerar.",
-  "publishedAt": "2026-12-11T09:30:21Z",
-  "assetName": "POSBridge-Setup-v1.2.116.exe"
+  "version": "1.2.117",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.117/POSBridge-Setup-v1.2.117.exe",
+  "releaseNotes": "POS Bridge reîncearcă pornirea la autentificarea în Windows și verifică aplicația după deblocarea calculatorului. Dacă o oprire neașteptată întrerupe o operațiune, verificați plata și bonul înainte de reluare. Actualizarea așteaptă finalizarea comenzilor în curs. La reconectare, imprimantele Datecs încearcă mai întâi portul serial salvat și evită portul rezervat terminalului bancar.",
+  "publishedAt": "2026-12-14T07:09:47Z",
+  "assetName": "POSBridge-Setup-v1.2.117.exe"
 }
