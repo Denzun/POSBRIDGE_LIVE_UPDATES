@@ -1,7 +1,7 @@
 {
-  "version": "1.2.119",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.119/POSBridge-Setup-v1.2.119.exe",
-  "releaseNotes": "POS Bridge poate opri încercările de conectare la închiderea aplicației și așteaptă finalizarea bonurilor și plăților în curs. Partner FP (PF 80K) are detectare automată prin USB / Serial, informații despre dispozitiv și citirea cotelor TVA din Rapoarte. Lista imprimantelor este ordonată alfabetic. Actualizarea include și îmbunătățiri pentru preluarea fișierelor POBsoft și diagnosticarea pornirii în Windows.",
-  "publishedAt": "2026-12-14T13:24:01Z",
-  "assetName": "POSBridge-Setup-v1.2.119.exe"
+  "version": "1.2.120",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.120/POSBridge-Setup-v1.2.120.exe",
+  "releaseNotes": "În Rapoarte → Jurnal electronic, noua opțiune „Consultă jurnalul” permite căutarea documentelor Datecs (DUDE) după dată și oră. Puteți previzualiza documentele și tipări o copie nefiscală a unui bon, fără o nouă vânzare sau plată. Rapoartele sunt disponibile doar pentru previzualizare. Versiunea include și îmbunătățiri pentru plățile neconfirmate, Bonuri de verificat, comunicarea cu POBsoft și reconectarea Datecs, suport pentru BlueCash-50 prin Wi-Fi și o interfață nouă pentru instalare și actualizare.",
+  "publishedAt": "2026-12-22T10:56:19Z",
+  "assetName": "POSBridge-Setup-v1.2.120.exe"
 }
