@@ -1,7 +1,7 @@
 {
-  "version": "1.2.121",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.121/POSBridge-Setup-v1.2.121.exe",
-  "releaseNotes": "Datecs BlueCash-50 prin Wi-Fi. Noul buton „Asociază BC50” permite asocierea fără pornirea monitorizării. În Operațiuni puteți introduce și scoate numerar, cu verificarea soldului și protecție împotriva repetării unei operațiuni neconfirmate. Pentru numerar este necesară aplicația POS Bridge Wi-Fi 1.5 sau mai nouă pe BC50. Aplicația Android se instalează separat.",
-  "publishedAt": "2026-12-22T13:03:41Z",
-  "assetName": "POSBridge-Setup-v1.2.121.exe"
+  "version": "1.2.122",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.122/POSBridge-Setup-v1.2.122.exe",
+  "releaseNotes": "Pentru imprimantele Datecs conectate prin DUDE, POS Bridge verifică automat starea transmiterii la ANAF la conectare și după raportul Z. Apăsați indicatorul de pe ecranul principal pentru numărul raportului, data, ora și, în caz de eroare, codul și pașii recomandați. Un răspuns gol sau nevalid nu mai apare ca transmitere reușită. „Verifică acum” citește starea fără a retrimite raportul.",
+  "publishedAt": "2026-12-22T14:13:34Z",
+  "assetName": "POSBridge-Setup-v1.2.122.exe"
 }
