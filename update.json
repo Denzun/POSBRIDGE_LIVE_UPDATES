@@ -1,7 +1,7 @@
 {
-  "version": "1.2.122",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.122/POSBridge-Setup-v1.2.122.exe",
-  "releaseNotes": "Pentru imprimantele Datecs conectate prin DUDE, POS Bridge verifică automat starea transmiterii la ANAF la conectare și după raportul Z. Apăsați indicatorul de pe ecranul principal pentru numărul raportului, data, ora și, în caz de eroare, codul și pașii recomandați. Un răspuns gol sau nevalid nu mai apare ca transmitere reușită. „Verifică acum” citește starea fără a retrimite raportul.",
-  "publishedAt": "2026-12-22T14:13:34Z",
-  "assetName": "POSBridge-Setup-v1.2.122.exe"
+  "version": "1.2.123",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.123/POSBridge-Setup-v1.2.123.exe",
+  "releaseNotes": "După o întrerupere, comenzile incerte rămân în „Bonuri de verificat”, iar vânzările noi pot continua când dispozitivele sunt disponibile. Pentru Datecs, POS Bridge preia bonuri și în timpul tipăririi, verifică imprimanta înainte de încasare și recunoaște retrimiterile bonurilor numerotate chiar dacă se schimbă numele fișierului. Dacă DUDE nu răspunde, operațiunea incertă rămâne pentru verificare, fără repetarea automată a plății sau a tipăririi. Operațiunile de numerar se afișează corect în lei.",
+  "publishedAt": "2026-12-23T09:17:25Z",
+  "assetName": "POSBridge-Setup-v1.2.123.exe"
 }
