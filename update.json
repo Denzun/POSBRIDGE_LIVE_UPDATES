@@ -1,7 +1,7 @@
 {
-  "version": "1.2.123",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.123/POSBridge-Setup-v1.2.123.exe",
-  "releaseNotes": "După o întrerupere, comenzile incerte rămân în „Bonuri de verificat”, iar vânzările noi pot continua când dispozitivele sunt disponibile. Pentru Datecs, POS Bridge preia bonuri și în timpul tipăririi, verifică imprimanta înainte de încasare și recunoaște retrimiterile bonurilor numerotate chiar dacă se schimbă numele fișierului. Dacă DUDE nu răspunde, operațiunea incertă rămâne pentru verificare, fără repetarea automată a plății sau a tipăririi. Operațiunile de numerar se afișează corect în lei.",
-  "publishedAt": "2026-12-23T09:17:25Z",
-  "assetName": "POSBridge-Setup-v1.2.123.exe"
+  "version": "1.2.124",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.124/POSBridge-Setup-v1.2.124.exe",
+  "releaseNotes": "POS Bridge păstrează istoricul, confirmările și bonurile de verificat în afara folderului bonuri. La prima pornire mută automat înregistrările existente, fără suprascriere. Pentru bonurile Datecs în modul Standard, POS Bridge verifică accesul la jurnalul de confirmări înainte de tipărire. Dacă un bon a fost deja tipărit, verificați jurnalul fiscal și încasarea înainte de a-l marca drept rezolvat. Nu repetați plata sau tipărirea.",
+  "publishedAt": "2026-12-23T12:51:22Z",
+  "assetName": "POSBridge-Setup-v1.2.124.exe"
 }
