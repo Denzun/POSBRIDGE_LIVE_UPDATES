@@ -1,7 +1,7 @@
 {
-  "version": "1.2.124",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.124/POSBridge-Setup-v1.2.124.exe",
-  "releaseNotes": "POS Bridge păstrează istoricul, confirmările și bonurile de verificat în afara folderului bonuri. La prima pornire mută automat înregistrările existente, fără suprascriere. Pentru bonurile Datecs în modul Standard, POS Bridge verifică accesul la jurnalul de confirmări înainte de tipărire. Dacă un bon a fost deja tipărit, verificați jurnalul fiscal și încasarea înainte de a-l marca drept rezolvat. Nu repetați plata sau tipărirea.",
-  "publishedAt": "2026-12-23T12:51:22Z",
-  "assetName": "POSBridge-Setup-v1.2.124.exe"
+  "version": "1.2.125",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.125/POSBridge-Setup-v1.2.125.exe",
+  "releaseNotes": "În „Bonuri de verificat” puteți marca mai multe bonuri ca rezolvate. Bonurile rezolvate rămân în arhivă și nu mai reapar în listă. „Retipărire” din POBsoft permite reluarea unui bon identic dacă POS Bridge a confirmat că prima încercare s-a oprit înainte de emitere, fără o nouă debitare. Bonurile emise sau cu rezultat incert rămân protejate. Am corectat și redeschiderea ferestrei din zona de notificări fără întreruperea monitorizării.",
+  "publishedAt": "2026-12-28T11:29:47Z",
+  "assetName": "POSBridge-Setup-v1.2.125.exe"
 }
