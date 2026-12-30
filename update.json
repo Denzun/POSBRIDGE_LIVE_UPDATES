@@ -1,7 +1,7 @@
 {
-  "version": "1.2.125",
-  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.125/POSBridge-Setup-v1.2.125.exe",
-  "releaseNotes": "În „Bonuri de verificat” puteți marca mai multe bonuri ca rezolvate. Bonurile rezolvate rămân în arhivă și nu mai reapar în listă. „Retipărire” din POBsoft permite reluarea unui bon identic dacă POS Bridge a confirmat că prima încercare s-a oprit înainte de emitere, fără o nouă debitare. Bonurile emise sau cu rezultat incert rămân protejate. Am corectat și redeschiderea ferestrei din zona de notificări fără întreruperea monitorizării.",
-  "publishedAt": "2026-12-28T11:29:47Z",
-  "assetName": "POSBridge-Setup-v1.2.125.exe"
+  "version": "1.2.126",
+  "downloadUrl": "https://github.com/Denzun/POSBRIDGE_LIVE_UPDATES/releases/download/v1.2.126/POSBridge-Setup-v1.2.126.exe",
+  "releaseNotes": "În Setări → Aplicație, apăsați „Salvează arhiva pentru suport”. Pe Desktop apare un singur ZIP cu jurnalele POS Bridge și Windows din ultimele 72 de ore, până la 5 bonuri reușite și 5 cu erori, cu date filtrate, plus rezumatul bonurilor de verificat. Diagnosticul independent verifică pornirea la autentificarea în Windows chiar dacă POS Bridge nu se deschide.",
+  "publishedAt": "2026-12-30T07:55:46Z",
+  "assetName": "POSBridge-Setup-v1.2.126.exe"
 }
